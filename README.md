@@ -2,8 +2,9 @@
 
 **One notebook. Any APK. Forever.**
 
-**Open in Colab:** `https://colab.research.google.com/github/<your-user>/apk-builder-colab/blob/main/apk_builder_colab.ipynb`
-(replace `<your-user>` with your GitHub username)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Dabreaker/apk-builder-colab/blob/main/apk_builder_colab.ipynb)
+
+Or paste this in your browser: `https://colab.research.google.com/github/Dabreaker/apk-builder-colab/blob/main/apk_builder_colab.ipynb`
 
 This repo contains exactly one notebook — **`apk_builder_colab.ipynb`** — a universal
 **APK builder** for Android projects hosted on GitHub. It is designed to be written once
@@ -76,4 +77,4 @@ Compile hardware shouldn't be your laptop. Colab gives you a fresh Ubuntu VM wit
 
 ## First project using it
 
-[`dabreakr-craft`](../dabreakr-craft) — a C++ / OpenGL ES voxel survival game for Android 13+.
+[`dabreakr-craft`](https://github.com/Dabreaker/dabreakr-craft) — a C++ / OpenGL ES voxel survival game for Android 13+.
